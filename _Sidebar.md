@@ -4,4 +4,4 @@ Reference
     * [MPR121](http://cache.freescale.com/files/sensors/doc/data_sheet/MPR121.pdf)
 * Software
     * External libraries
-        * [FastLED]()
+        * [FastLED](http://fastled.io/)
